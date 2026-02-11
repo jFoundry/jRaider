@@ -1,0 +1,17 @@
+{
+  "Group": "me.sevend",
+  "Name": "jRaider",
+  "Version": "1.0.0",
+  "Description": "Hytale Build Plugin",
+  "Authors": [
+    {
+      "Name": "7D_"
+    }
+  ],
+  "ServerVersion": "*",
+  "Dependencies": {},
+  "OptionalDependencies": {},
+  "DisabledByDefault": false,
+  "Main": "me.sevend.JRaider",
+  "IncludesAssetPack": true
+}
